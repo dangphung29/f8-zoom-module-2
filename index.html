@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đen - Spotify</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Left Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fab fa-spotify"></i>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <h2 class="section-title">Your Library</h2>
+                    <button class="create-btn">
+                        <i class="fas fa-plus"></i>
+                        Create
+                    </button>
+                </div>
+
+                <div class="nav-tabs hidden">
+                    <button class="nav-tab active">Playlists</button>
+                    <button class="nav-tab">Artists</button>
+                </div>
+
+                <div class="search-library hidden">
+                    <button class="search-library-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="sort-btn">
+                        <p class="sort-by">Recents </p><i class="fas fa-list"></i>
+
+                        <div class="recents hidden">
+                            <ul class="sort-by">
+                                <p class="recents-title">Sort by</p>
+                                <li class="sort-by-item active">
+                                    <p>Recents</p>
+                                    <i class="fa-solid fa-check"></i>
+                                </li>
+                                <li class="sort-by-item">
+                                    <p>Recently Added</p>
+                                    <i class="fa-solid"></i>
+                                </li>
+                                <li class="sort-by-item">
+                                    <p>Alphabetical</p>
+                                    <i class="fa-solid"></i>
+                                </li>
+                                <li class="sort-by-item">
+                                    <p>Creator</p>
+                                    <i class="fa-solid"></i>
+                                </li>
+                            </ul>
+                            <div>
+                                <p class="recents-title">View as</p>
+                                <ul class="view-as">
+                                    <li class="view-as-item active">
+                                        <svg data-encore-id="icon" role="img" aria-hidden="true"
+                                            class="e-91000-icon e-91000-baseline" viewBox="0 0 16 16"
+                                            style="--encore-icon-height: var(--encore-graphic-size-decorative-smaller); --encore-icon-width: var(--encore-graphic-size-decorative-smaller);">
+                                            <path fill="currentColor"
+                                                d="M15.5 13.5H.5V12h15zm0-4.75H.5v-1.5h15zm0-4.75H.5V2.5h15z"></path>
+                                        </svg>
+                                    </li>
+                                    <li class="view-as-item">
+                                        <svg data-encore-id="icon" role="img" aria-hidden="true"
+                                            class="e-91000-icon e-91000-baseline e-91000-icon--auto-mirror"
+                                            viewBox="0 0 16 16"
+                                            style="--encore-icon-height: var(--encore-graphic-size-decorative-smaller); --encore-icon-width: var(--encore-graphic-size-decorative-smaller);">
+                                            <path fill="currentColor"
+                                                d="M15 14.5H5V13h10zm0-5.75H5v-1.5h10zM15 3H5V1.5h10zM3 3H1V1.5h2zm0 11.5H1V13h2zm0-5.75H1v-1.5h2z">
+                                            </path>
+                                        </svg>
+                                    </li>
+                                    <li class="view-as-item">
+                                        <svg data-encore-id="icon" role="img" aria-hidden="true"
+                                            class="e-91000-icon e-91000-baseline" viewBox="0 0 16 16"
+                                            style="--encore-icon-height: var(--encore-graphic-size-decorative-smaller); --encore-icon-width: var(--encore-graphic-size-decorative-smaller);">
+                                            <path fill="currentColor"
+                                                d="M1 1h3v3H1zm0 5.5h3v3H1zM4 12H1v3h3zM6.5 1h3v3h-3zm3 5.5h-3v3h3zm-3 5.5h3v3h-3zM15 1h-3v3h3zm-3 5.5h3v3h-3zm3 5.5h-3v3h3z">
+                                            </path>
+                                        </svg>
+                                    </li>
+                                    <li class="view-as-item">
+                                        <svg data-encore-id="icon" role="img" aria-hidden="true"
+                                            class="e-91000-icon e-91000-baseline" viewBox="0 0 16 16"
+                                            style="--encore-icon-height: var(--encore-graphic-size-decorative-smaller); --encore-icon-width: var(--encore-graphic-size-decorative-smaller);">
+                                            <path fill="currentColor"
+                                                d="M1 1h6v6H1zm1.5 1.5v3h3v-3zM1 9h6v6H1zm1.5 1.5v3h3v-3zM9 1h6v6H9zm1.5 1.5v3h3v-3zM9 9h6v6H9zm1.5 1.5v3h3v-3z">
+                                            </path>
+                                        </svg>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+
+
+                    </button>
+                </div>
+
+                <div class="library-content hidden">
+
+                    <div class="library-item">
+                        <img src="placeholder.svg?height=48&width=48" alt="Đen" class="item-image" />
+                        <div class="item-info">
+                            <div class="item-title">Đen</div>
+                            <div class="item-subtitle">Artist</div>
+                        </div>
+                    </div>
+
+                    <div class="library-item">
+                        <img src="placeholder.svg?height=48&width=48" alt="Trúc Nhân" class="item-image" />
+                        <div class="item-info">
+                            <div class="item-title">Trúc Nhân</div>
+                            <div class="item-subtitle">Artist</div>
+                        </div>
+                    </div>
+
+                    <div class="library-item">
+                        <img src="placeholder.svg?height=48&width=48" alt="24.03" class="item-image" />
+                        <div class="item-info">
+                            <div class="item-title">24.03</div>
+                            <div class="item-subtitle">Playlist • Han</div>
+                        </div>
+                    </div>
+
+                    <div class="library-item">
+                        <img src="placeholder.svg?height=48&width=48" alt="Thùy Chi" class="item-image" />
+                        <div class="item-info">
+                            <div class="item-title">Thùy Chi</div>
+                            <div class="item-subtitle">Artist</div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="search-container">
+                    <div class="search-box">
+                        <button class="home-btn">
+                            <i class="fas fa-home"></i>
+                        </button>
+                        <div class="search-input-wrapper">
+                            <i class="fas fa-search search-icon"></i>
+                            <input id="searchInput" type="text" placeholder="What do you want to play?"
+                                class="search-input" autocomplete="off" />
+                            <div id="resultsPanel" class="results-panel" role="list"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <div class="auth-buttons hidden">
+                        <button class="auth-btn signup-btn">Sign up</button>
+                        <button class="auth-btn login-btn">Log in</button>
+                    </div>
+                    <div class="user-menu">
+                        <p class="user-name"></p>
+                        <button class="user-avatar hidden" id="userAvatar">
+                            <img src="placeholder.svg?height=32&width=32" alt="User Avatar" />
+                        </button>
+                        <div class="user-dropdown" id="userDropdown">
+                            <div class="dropdown-item" id="logoutBtn">
+                                <i class="fas fa-sign-out-alt"></i>
+                                <span>Log out</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="content-wrapper">
+                <!-- Today's Biggest Hits Section -->
+                <section class="hits-section">
+                    <div class="section-header">
+                        <h2 class="section-heading">
+                            Today's biggest hits
+                        </h2>
+                    </div>
+                    <div class="hits-grid">
+
+                    </div>
+                </section>
+
+                <!-- Popular Artists Section -->
+                <section class="artists-section">
+                    <div class="section-header">
+                        <h2 class="section-heading">Popular artists</h2>
+                    </div>
+                    <div class="artists-grid">
+                    </div>
+                </section>
+
+                <!-- Artist Hero Section -->
+                <section class="artist-hero hidden">
+                    <div class="hero-background">
+                        <img src="placeholder.svg" alt="Đen artist background" class="hero-image" />
+                        <div class="hero-overlay"></div>
+                    </div>
+                    <div class="hero-content">
+                        <div class="verified-badge">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Verified Artist</span>
+                        </div>
+                        <h1 class="artist-name">Đen</h1>
+                        <p class="monthly-listeners">
+                            1,021,833 monthly listeners
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Artist Controls -->
+                <section class="artist-controls hidden">
+                    <button class="play-btn-large">
+                        <i class="fas fa-play"></i>
+                    </button>
+                </section>
+
+                <!-- Popular Tracks -->
+                <section class="popular-section hidden">
+                    <h2 class="section-title">Popular</h2>
+                    <div class="track-list">
+                        <div class="track-item">
+                            <div class="track-number">1</div>
+                            <div class="track-image">
+                                <img src="placeholder.svg?height=40&width=40" alt="Cho Tôi Lang Thang" />
+                            </div>
+                            <div class="track-info">
+                                <div class="track-name">
+                                    Cho Tôi Lang Thang
+                                </div>
+                            </div>
+                            <div class="track-plays">27,498,341</div>
+                            <div class="track-duration">4:18</div>
+                            <button class="track-menu-btn">
+                                <i class="fas fa-ellipsis-h"></i>
+                            </button>
+                        </div>
+
+                        <div class="track-item playing">
+                            <div class="track-number">
+                                <i class="fas fa-volume-up playing-icon"></i>
+                            </div>
+                            <div class="track-image">
+                                <img src="placeholder.svg?height=40&width=40" alt="Lối Nhỏ" />
+                            </div>
+                            <div class="track-info">
+                                <div class="track-name playing-text">
+                                    Lối Nhỏ
+                                </div>
+                            </div>
+                            <div class="track-plays">45,686,866</div>
+                            <div class="track-duration">4:12</div>
+                            <button class="track-menu-btn">
+                                <i class="fas fa-ellipsis-h"></i>
+                            </button>
+                        </div>
+
+                        <div class="track-item">
+                            <div class="track-number">3</div>
+                            <div class="track-image">
+                                <img src="placeholder.svg?height=40&width=40" alt="Cho Minh Em" />
+                            </div>
+                            <div class="track-info">
+                                <div class="track-name">Cho Minh Em</div>
+                            </div>
+                            <div class="track-plays">20,039,024</div>
+                            <div class="track-duration">3:26</div>
+                            <button class="track-menu-btn">
+                                <i class="fas fa-ellipsis-h"></i>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Bottom Player -->
+        <footer class="player hidden">
+            <audio src="" class="hidden"></audio>
+            <div class="player-left">
+                <img src="placeholder.svg?height=56&width=56" alt="Current track" class="player-image" />
+                <div class="player-info">
+                    <div class="player-title">
+                        Chưa có bài hát
+                    </div>
+                    <div class="player-artist">Chưa có bài hát</div>
+                </div>
+                <button class="add-btn">
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+            </div>
+
+            <div class="player-center">
+                <div class="player-controls">
+                    <button class="control-btn random">
+                        <i class="fas fa-random"></i>
+                    </button>
+                    <button class="control-btn back">
+                        <i class="fas fa-step-backward"></i>
+                    </button>
+                    <button class="control-btn play-btn">
+                        <i class="fas fa-play"></i>
+                    </button>
+                    <button class="control-btn next">
+                        <i class="fas fa-step-forward"></i>
+                    </button>
+                    <button class="control-btn redo">
+                        <i class="fas fa-redo"></i>
+                    </button>
+                </div>
+                <div class="progress-container">
+                    <span class="time curren-time">0:00</span>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 0%"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <span class="time now-song-duration">00:00</span>
+                </div>
+            </div>
+
+            <div class="player-right">
+                <button class="control-btn">
+                    <i class="fas fa-microphone"></i>
+                </button>
+                <div class="volume-container">
+                    <button class="control-btn">
+                        <i class="fas fa-volume-down"></i>
+
+                    </button>
+                    <div class="volume-bar">
+                        <div class="volume-fill"></div>
+                        <div class="volume-handle"></div>
+                    </div>
+                </div>
+                <button class="control-btn">
+                    <i class="fas fa-expand"></i>
+                </button>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Auth Modal -->
+    <div class="modal-overlay" id="authModal">
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <div class="modal-content">
+                <div class="modal-logo">
+                    <i class="fab fa-spotify"></i>
+                </div>
+
+                <!-- Sign Up Form -->
+                <div class="auth-form" id="signupForm">
+                    <h1 class="modal-heading">
+                        Sign up to start listening
+                    </h1>
+
+                    <form class="auth-form-content">
+                        <div class="form-group">
+                            <input type="email" placeholder="Email address" class="form-input" id="signupEmail" />
+                            <div class="error-message">
+                                <i class="fas fa-info-circle"></i>
+                                <span>Please enter a valid email
+                                    address</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="password" placeholder="Password" class="form-input" id="signupPassword" />
+                            <div class="error-message">
+                                <i class="fas fa-info-circle"></i>
+                                <span>Password must be at least 8
+                                    characters</span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="auth-submit-btn">
+                            Sign Up
+                        </button>
+                    </form>
+
+                    <div class="auth-switch">
+                        <span>Already have an account? </span>
+                        <button class="auth-link" id="showLogin">
+                            Log in here
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Login Form -->
+                <div class="auth-form" id="loginForm" style="display: none">
+                    <h1 class="modal-heading">Log in to Spotify</h1>
+
+                    <form class="auth-form-content">
+                        <div class="form-group">
+                            <input type="email" placeholder="Email address" class="form-input" id="loginEmail" />
+                            <div class="error-message">
+                                <i class="fas fa-info-circle"></i>
+                                <span>Please enter a valid email
+                                    address</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="password" placeholder="Password" class="form-input" id="loginPassword" />
+                            <div class="error-message">
+                                <i class="fas fa-info-circle"></i>
+                                <span>Please enter your password</span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="auth-submit-btn">
+                            Log In
+                        </button>
+                    </form>
+
+                    <div class="auth-switch">
+                        <span>Don't have an account? </span>
+                        <button class="auth-link" id="showSignup">
+                            Sign up here
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="tooltip-text">
+    </div>
+
+    <!-- Menu popup -->
+    <div id="track-menu"
+        style="display:none; position:absolute; background:#fff; border-radius:8px; box-shadow:0 4px 15px rgba(0,0,0,0.2); z-index:1000; min-width:150px;">
+        <div class="menu-item add-to-playlist" style="padding:10px; cursor:pointer;">Add to Playlist</div>
+        <div class="menu-item remove-from-playlist" style="padding:10px; cursor:pointer;">Remove from Playlist</div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="./configAxios.js"></script>
+    <script src="main.js" type="module"></script>
+
+
+
+
+</body>
+
+</html>
